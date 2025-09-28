@@ -1,0 +1,30 @@
+﻿I'm sorry, but an uncaught exception occurred.
+
+While running game code:
+  File "game/script.rpy", line 3, in script
+    image my_frame_background = Frame(room,100,50,100,50)
+  File "game/script.rpy", line 3, in <module>
+    image my_frame_background = Frame(room,100,50,100,50)
+                                      ^^^^               
+NameError: name 'room' is not defined. Did you mean: 'Zoom'?
+
+-- Full Traceback ------------------------------------------------------------
+
+Traceback (most recent call last):
+  File "game/script.rpy", line 3, in script
+    image my_frame_background = Frame(room,100,50,100,50)
+  File "renpy/ast.py", line 1273, in execute
+    img = renpy.python.py_eval_bytecode(self.code.bytecode)
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "renpy/python.py", line 1285, in py_eval_bytecode
+    return eval(bytecode, globals, locals)
+           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "game/script.rpy", line 3, in <module>
+    image my_frame_background = Frame(room,100,50,100,50)
+                                      ^^^^               
+NameError: name 'room' is not defined. Did you mean: 'Zoom'?
+
+macOS-15.4.1-arm64-arm-64bit arm64
+Ren'Py 8.4.1.25072401
+The Game of Life 1.0
+Sat Sep 27 19:10:32 2025
